@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-02T15:24:30 IST" name="Surefire suite" finished-at="2026-01-02T15:24:30 IST" duration-ms="47">
+    <groups>
+    </groups>
+    <test started-at="2026-01-02T15:24:30 IST" name="Surefire test" finished-at="2026-01-02T15:24:30 IST" duration-ms="47">
+      <class name="jenkinsPrc.JenkinsPrcTest">
+        <test-method signature="jenkinsPrcTest()[pri:0, instance:jenkinsPrc.JenkinsPrcTest@1ed1993a]" started-at="2026-01-02T15:24:30 IST" name="jenkinsPrcTest" finished-at="2026-01-02T15:24:30 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- jenkinsPrcTest -->
+      </class> <!-- jenkinsPrc.JenkinsPrcTest -->
+      <class name="mavenPrc.MavenPrcTest">
+        <test-method signature="mavenPrcTest()[pri:0, instance:mavenPrc.MavenPrcTest@1f3f4916]" started-at="2026-01-02T15:24:30 IST" name="mavenPrcTest" finished-at="2026-01-02T15:24:30 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mavenPrcTest -->
+      </class> <!-- mavenPrc.MavenPrcTest -->
+      <class name="githubPrc.GithubPrcTest">
+        <test-method signature="githubPrcTest()[pri:0, instance:githubPrc.GithubPrcTest@778d1062]" started-at="2026-01-02T15:24:30 IST" name="githubPrcTest" finished-at="2026-01-02T15:24:30 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- githubPrcTest -->
+      </class> <!-- githubPrc.GithubPrcTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
